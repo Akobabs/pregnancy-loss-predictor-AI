@@ -1,0 +1,12 @@
+,High,Low,Mean |SHAP| (all classes)
+BMI,1.94066,1.94066,1.94066
+Pre-existing Diabetes,1.54704,1.54704,1.54704
+Mental Health Concern,1.20515,1.20515,1.20515
+Heart Rate (bpm),0.9946,0.9946,0.9946
+Blood Sugar (mmol/L),0.95002,0.95002,0.95002
+Gestational Diabetes,0.67286,0.67286,0.67286
+Systolic BP (mmHg),0.3612,0.3612,0.3612
+Previous Complications,0.34873,0.34873,0.34873
+Diastolic BP (mmHg),0.30662,0.30662,0.30662
+Age (years),0.25779,0.25779,0.25779
+Body Temperature (°F),0.17822,0.17822,0.17822
