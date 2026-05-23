@@ -1,0 +1,21 @@
+Pregnancy Risk Predictor CDSS – Classification Report
+Run date : 2026-05-23 12:21:47
+Model    : XGBoost
+CV folds : 5-fold Stratified
+====================================================
+
+              precision    recall  f1-score   support
+
+        High       0.99      0.99      0.99       474
+         Low       0.99      0.99      0.99       713
+
+    accuracy                           0.99      1187
+   macro avg       0.99      0.99      0.99      1187
+weighted avg       0.99      0.99      0.99      1187
+
+
+Confusion Matrix (rows=actual, cols=predicted):
+Classes: ['High', 'Low']
+
+  467	7
+  6	707
